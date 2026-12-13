@@ -1,0 +1,534 @@
+﻿Idobelyeg;Tipus;Adat
+11:57:45.934;Meres;Naplozas elinditva
+11:57:45.940;Allapot;Mérés elindítva, mentés ide: C:\Users\balid\OneDrive\Asztali gép\ControllerMapperMeresek
+11:58:07.209;Gomb;PS=Cross -> Xbox=A
+11:58:07.297;Gomb;PS=None -> Xbox=None
+11:58:07.667;Gomb;PS=Cross -> Xbox=A
+11:58:07.743;Gomb;PS=None -> Xbox=None
+11:58:08.373;Gomb;PS=Cross -> Xbox=A
+11:58:08.460;Gomb;PS=None -> Xbox=None
+11:58:11.503;Gomb;PS=Cross -> Xbox=A
+11:58:11.599;Gomb;PS=None -> Xbox=None
+11:58:12.059;Gomb;PS=Cross -> Xbox=A
+11:58:12.153;Gomb;PS=None -> Xbox=None
+11:58:12.738;Gomb;PS=Cross -> Xbox=A
+11:58:12.843;Gomb;PS=None -> Xbox=None
+11:58:13.132;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:58:13.205;Gomb;PS=None -> Xbox=None
+11:58:13.233;Gomb;PS=Cross -> Xbox=A
+11:58:13.343;Gomb;PS=None -> Xbox=None
+11:58:13.885;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:58:13.965;Gomb;PS=None -> Xbox=None
+11:58:14.081;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:58:14.142;Gomb;PS=None -> Xbox=None
+11:58:14.264;Gomb;PS=Cross -> Xbox=A
+11:58:14.368;Gomb;PS=None -> Xbox=None
+11:58:15.146;Gomb;PS=Cross -> Xbox=A
+11:58:15.240;Gomb;PS=None -> Xbox=None
+11:58:16.818;Gomb;PS=Cross -> Xbox=A
+11:58:16.928;Gomb;PS=None -> Xbox=None
+11:58:17.223;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:58:17.308;Gomb;PS=None -> Xbox=None
+11:58:17.335;Gomb;PS=Cross -> Xbox=A
+11:58:17.435;Gomb;PS=None -> Xbox=None
+11:58:21.083;Gomb;PS=Options -> Xbox=Start
+11:58:21.184;Gomb;PS=None -> Xbox=None
+11:58:21.707;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:21.794;Gomb;PS=None -> Xbox=None
+11:58:21.856;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:21.949;Gomb;PS=None -> Xbox=None
+11:58:22.011;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:22.090;Gomb;PS=None -> Xbox=None
+11:58:22.160;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:22.222;Gomb;PS=None -> Xbox=None
+11:58:22.304;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:22.392;Gomb;PS=None -> Xbox=None
+11:58:22.455;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:58:22.525;Gomb;PS=None -> Xbox=None
+11:58:22.729;Gomb;PS=Square -> Xbox=X
+11:58:22.822;Gomb;PS=None -> Xbox=None
+11:58:23.016;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:58:23.112;Gomb;PS=None -> Xbox=None
+11:58:23.217;Gomb;PS=Square -> Xbox=X
+11:58:23.294;Gomb;PS=None -> Xbox=None
+11:58:23.590;Gomb;PS=Cross -> Xbox=A
+11:58:23.699;Gomb;PS=None -> Xbox=None
+11:58:35.198;Gomb;PS=Square, L2Digital -> Xbox=X
+11:58:35.384;Gomb;PS=None -> Xbox=None
+11:58:35.630;Gomb;PS=Square, R2Digital -> Xbox=X
+11:58:35.693;Gomb;PS=R2Digital -> Xbox=None
+11:59:30.226;Gomb;PS=Options -> Xbox=Start
+11:59:30.382;Gomb;PS=None -> Xbox=None
+11:59:30.946;Gomb;PS=Circle -> Xbox=B
+11:59:31.062;Gomb;PS=None -> Xbox=None
+11:59:33.475;Gomb;PS=DPadRight -> Xbox=DPadRight
+11:59:33.631;Gomb;PS=None -> Xbox=None
+11:59:34.011;Gomb;PS=Circle -> Xbox=B
+11:59:34.136;Gomb;PS=None -> Xbox=None
+11:59:34.381;Gomb;PS=Circle -> Xbox=B
+11:59:34.471;Gomb;PS=None -> Xbox=None
+11:59:34.909;Gomb;PS=Options -> Xbox=Start
+11:59:35.084;Gomb;PS=None -> Xbox=None
+11:59:35.681;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:35.794;Gomb;PS=None -> Xbox=None
+11:59:35.871;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:35.967;Gomb;PS=None -> Xbox=None
+11:59:36.939;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:37.051;Gomb;PS=None -> Xbox=None
+11:59:37.908;Gomb;PS=Square -> Xbox=X
+11:59:38.048;Gomb;PS=None -> Xbox=None
+11:59:39.342;Gomb;PS=Cross -> Xbox=A
+11:59:39.403;Gomb;PS=None -> Xbox=None
+11:59:39.676;Gomb;PS=Square -> Xbox=X
+11:59:39.758;Gomb;PS=None -> Xbox=None
+11:59:40.098;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:59:40.180;Gomb;PS=None -> Xbox=None
+11:59:40.261;Gomb;PS=Cross -> Xbox=A
+11:59:40.351;Gomb;PS=None -> Xbox=None
+11:59:48.424;Gomb;PS=Options -> Xbox=Start
+11:59:48.574;Gomb;PS=None -> Xbox=None
+11:59:49.202;Gomb;PS=Square -> Xbox=X
+11:59:49.319;Gomb;PS=None -> Xbox=None
+11:59:49.733;Gomb;PS=Cross -> Xbox=A
+11:59:49.821;Gomb;PS=None -> Xbox=None
+11:59:50.354;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:50.451;Gomb;PS=None -> Xbox=None
+11:59:50.544;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:50.629;Gomb;PS=None -> Xbox=None
+11:59:50.719;Gomb;PS=DPadDown -> Xbox=DPadDown
+11:59:50.806;Gomb;PS=None -> Xbox=None
+11:59:51.962;Gomb;PS=Square -> Xbox=X
+11:59:52.110;Gomb;PS=None -> Xbox=None
+11:59:52.423;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+11:59:52.505;Gomb;PS=None -> Xbox=None
+11:59:52.612;Gomb;PS=Cross -> Xbox=A
+11:59:52.756;Gomb;PS=None -> Xbox=None
+12:00:03.889;Gomb;PS=Square -> Xbox=X
+12:00:04.919;Gomb;PS=R2Digital -> Xbox=None
+12:00:55.343;Gomb;PS=Square -> Xbox=X
+12:00:55.600;Gomb;PS=L2Digital, R2Digital -> Xbox=None
+12:01:03.782;Gomb;PS=Square, L2Digital -> Xbox=X
+12:01:04.071;Gomb;PS=R2Digital -> Xbox=None
+12:01:13.177;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:13.273;Gomb;PS=None -> Xbox=None
+12:01:13.375;Gomb;PS=Cross -> Xbox=A
+12:01:13.494;Gomb;PS=None -> Xbox=None
+12:01:13.580;Gomb;PS=Cross -> Xbox=A
+12:01:13.645;Gomb;PS=None -> Xbox=None
+12:01:13.875;Gomb;PS=Cross -> Xbox=A
+12:01:13.961;Gomb;PS=None -> Xbox=None
+12:01:14.761;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:14.848;Gomb;PS=None -> Xbox=None
+12:01:15.084;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:15.189;Gomb;PS=None -> Xbox=None
+12:01:15.426;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:15.521;Gomb;PS=None -> Xbox=None
+12:01:15.735;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:15.833;Gomb;PS=None -> Xbox=None
+12:01:16.166;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:16.255;Gomb;PS=None -> Xbox=None
+12:01:16.509;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:16.590;Gomb;PS=None -> Xbox=None
+12:01:16.856;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:16.921;Gomb;PS=None -> Xbox=None
+12:01:17.161;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:17.245;Gomb;PS=None -> Xbox=None
+12:01:17.721;Gomb;PS=Cross -> Xbox=A
+12:01:17.834;Gomb;PS=None -> Xbox=None
+12:01:18.729;Gomb;PS=Cross -> Xbox=A
+12:01:18.822;Gomb;PS=None -> Xbox=None
+12:01:19.284;Gomb;PS=Circle -> Xbox=B
+12:01:19.367;Gomb;PS=None -> Xbox=None
+12:01:19.550;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:19.659;Gomb;PS=None -> Xbox=None
+12:01:19.942;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:20.051;Gomb;PS=None -> Xbox=None
+12:01:20.304;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:20.389;Gomb;PS=None -> Xbox=None
+12:01:20.535;Gomb;PS=Cross -> Xbox=A
+12:01:20.662;Gomb;PS=None -> Xbox=None
+12:01:21.532;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:21.620;Gomb;PS=None -> Xbox=None
+12:01:21.676;Gomb;PS=Cross -> Xbox=A
+12:01:21.777;Gomb;PS=None -> Xbox=None
+12:01:22.402;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:22.506;Gomb;PS=None -> Xbox=None
+12:01:22.781;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:22.901;Gomb;PS=None -> Xbox=None
+12:01:23.185;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:23.256;Gomb;PS=None -> Xbox=None
+12:01:23.516;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:23.610;Gomb;PS=None -> Xbox=None
+12:01:23.891;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:24.009;Gomb;PS=None -> Xbox=None
+12:01:24.175;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:24.284;Gomb;PS=None -> Xbox=None
+12:01:24.484;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:24.579;Gomb;PS=None -> Xbox=None
+12:01:25.386;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:25.487;Gomb;PS=None -> Xbox=None
+12:01:26.398;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:26.516;Gomb;PS=None -> Xbox=None
+12:01:27.077;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:27.167;Gomb;PS=None -> Xbox=None
+12:01:28.011;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:28.074;Gomb;PS=None -> Xbox=None
+12:01:28.339;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:28.473;Gomb;PS=None -> Xbox=None
+12:01:28.530;Gomb;PS=Cross -> Xbox=A
+12:01:28.647;Gomb;PS=None -> Xbox=None
+12:01:30.303;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:30.403;Gomb;PS=None -> Xbox=None
+12:01:30.600;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:30.717;Gomb;PS=None -> Xbox=None
+12:01:31.093;Gomb;PS=Circle -> Xbox=B
+12:01:31.217;Gomb;PS=None -> Xbox=None
+12:01:31.612;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:31.705;Gomb;PS=None -> Xbox=None
+12:01:32.040;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:32.133;Gomb;PS=None -> Xbox=None
+12:01:32.225;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:32.303;Gomb;PS=None -> Xbox=None
+12:01:32.708;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:32.793;Gomb;PS=None -> Xbox=None
+12:01:33.032;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:33.103;Gomb;PS=None -> Xbox=None
+12:01:33.337;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:33.418;Gomb;PS=None -> Xbox=None
+12:01:33.896;Gomb;PS=Cross -> Xbox=A
+12:01:34.021;Gomb;PS=None -> Xbox=None
+12:01:34.411;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:34.523;Gomb;PS=None -> Xbox=None
+12:01:34.703;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:01:34.818;Gomb;PS=None -> Xbox=None
+12:01:35.205;Gomb;PS=Circle -> Xbox=B
+12:01:35.318;Gomb;PS=None -> Xbox=None
+12:01:35.631;Gomb;PS=Circle -> Xbox=B
+12:01:35.769;Gomb;PS=None -> Xbox=None
+12:01:36.274;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:36.342;Gomb;PS=None -> Xbox=None
+12:01:36.458;Gomb;PS=Cross -> Xbox=A
+12:01:36.568;Gomb;PS=None -> Xbox=None
+12:01:38.268;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:38.363;Gomb;PS=Cross, DPadLeft -> Xbox=DPadLeft, A
+12:01:38.372;Gomb;PS=Cross -> Xbox=A
+12:01:38.476;Gomb;PS=None -> Xbox=None
+12:01:38.730;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:38.838;Gomb;PS=None -> Xbox=None
+12:01:38.869;Gomb;PS=Cross -> Xbox=A
+12:01:38.981;Gomb;PS=None -> Xbox=None
+12:01:39.205;Gomb;PS=Cross -> Xbox=A
+12:01:39.288;Gomb;PS=None -> Xbox=None
+12:01:42.073;Gomb;PS=Cross -> Xbox=A
+12:01:42.177;Gomb;PS=None -> Xbox=None
+12:01:43.375;Gomb;PS=Options -> Xbox=Start
+12:01:43.497;Gomb;PS=None -> Xbox=None
+12:01:43.998;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:44.103;Gomb;PS=None -> Xbox=None
+12:01:44.168;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:44.263;Gomb;PS=None -> Xbox=None
+12:01:44.323;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:44.403;Gomb;PS=None -> Xbox=None
+12:01:44.469;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:44.570;Gomb;PS=None -> Xbox=None
+12:01:44.633;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:44.722;Gomb;PS=None -> Xbox=None
+12:01:44.963;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:01:45.048;Gomb;PS=None -> Xbox=None
+12:01:45.183;Gomb;PS=Square -> Xbox=X
+12:01:45.295;Gomb;PS=None -> Xbox=None
+12:01:45.590;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:01:45.674;Gomb;PS=None -> Xbox=None
+12:01:45.748;Gomb;PS=Cross -> Xbox=A
+12:01:45.850;Gomb;PS=None -> Xbox=None
+12:01:50.679;Gomb;PS=Square, L2Digital -> Xbox=X
+12:01:51.605;Gomb;PS=L2Digital -> Xbox=None
+12:01:54.837;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:01:55.511;Gomb;PS=R2Digital -> Xbox=None
+12:01:55.776;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:01:56.337;Gomb;PS=R2Digital -> Xbox=None
+12:02:00.832;Gomb;PS=Square, R2Digital -> Xbox=X
+12:02:01.237;Gomb;PS=R2Digital -> Xbox=None
+12:02:12.414;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:02:14.867;Gomb;PS=R2Digital -> Xbox=None
+12:03:05.551;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:03:05.684;Gomb;PS=None -> Xbox=None
+12:03:05.852;Gomb;PS=Circle -> Xbox=B
+12:03:05.956;Gomb;PS=None -> Xbox=None
+12:03:06.361;Gomb;PS=Circle -> Xbox=B
+12:03:06.465;Gomb;PS=None -> Xbox=None
+12:03:08.836;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:03:08.917;Gomb;PS=None -> Xbox=None
+12:03:08.960;Gomb;PS=Cross -> Xbox=A
+12:03:09.045;Gomb;PS=None -> Xbox=None
+12:03:15.693;Gomb;PS=Cross -> Xbox=A
+12:03:15.781;Gomb;PS=R2Digital -> Xbox=None
+12:03:19.845;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:03:22.536;Gomb;PS=R2Digital -> Xbox=None
+12:03:23.146;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:03:23.506;Gomb;PS=R2Digital -> Xbox=None
+12:03:45.774;Gomb;PS=Square, L2Digital -> Xbox=X
+12:03:45.896;Gomb;PS=L2Digital -> Xbox=None
+12:04:38.226;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:04:38.628;Gomb;PS=R2Digital -> Xbox=None
+12:04:55.290;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:04:55.734;Gomb;PS=R2Digital -> Xbox=None
+12:05:02.603;Gomb;PS=Square, L2Digital -> Xbox=X
+12:05:02.830;Gomb;PS=R2Digital -> Xbox=None
+12:05:06.106;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:05:07.396;Gomb;PS=R2Digital -> Xbox=None
+12:05:08.201;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:05:09.121;Gomb;PS=R2Digital -> Xbox=None
+12:05:23.914;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:05:24.479;Gomb;PS=R2Digital -> Xbox=None
+12:06:18.267;Gomb;PS=Square, L2Digital -> Xbox=X
+12:06:18.538;Gomb;PS=None -> Xbox=None
+12:06:21.787;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:06:23.674;Gomb;PS=R2Digital -> Xbox=None
+12:06:36.906;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:40.845;Gomb;PS=R2Digital -> Xbox=None
+12:06:41.921;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:42.376;Gomb;PS=R2Digital -> Xbox=None
+12:06:42.765;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:43.551;Gomb;PS=R2Digital -> Xbox=None
+12:06:47.326;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:48.303;Gomb;PS=R2Digital -> Xbox=None
+12:06:51.793;Gomb;PS=Square -> Xbox=X
+12:06:51.865;Gomb;PS=None -> Xbox=None
+12:06:56.071;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:56.876;Gomb;PS=R2Digital -> Xbox=None
+12:06:57.027;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:06:57.711;Gomb;PS=R2Digital -> Xbox=None
+12:07:03.775;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:07:03.963;Gomb;PS=R2Digital -> Xbox=None
+12:07:04.255;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:07:04.435;Gomb;PS=R2Digital -> Xbox=None
+12:07:04.575;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:07:04.770;Gomb;PS=R2Digital -> Xbox=None
+12:07:04.917;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:07:05.089;Gomb;PS=R2Digital -> Xbox=None
+12:07:05.258;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:07:05.404;Gomb;PS=R2Digital -> Xbox=None
+12:07:20.897;Gomb;PS=Cross -> Xbox=A
+12:07:21.028;Gomb;PS=None -> Xbox=None
+12:07:21.806;Gomb;PS=Cross -> Xbox=A
+12:07:21.917;Gomb;PS=None -> Xbox=None
+12:07:23.142;Gomb;PS=Cross -> Xbox=A
+12:07:23.253;Gomb;PS=None -> Xbox=None
+12:07:24.870;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:24.977;Gomb;PS=None -> Xbox=None
+12:07:25.566;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:25.702;Gomb;PS=None -> Xbox=None
+12:07:25.776;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:25.883;Gomb;PS=None -> Xbox=None
+12:07:26.197;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:26.328;Gomb;PS=None -> Xbox=None
+12:07:27.010;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:27.086;Gomb;PS=None -> Xbox=None
+12:07:27.715;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:27.869;Gomb;PS=None -> Xbox=None
+12:07:27.975;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:28.076;Gomb;PS=None -> Xbox=None
+12:07:28.155;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:28.261;Gomb;PS=None -> Xbox=None
+12:07:28.333;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:28.438;Gomb;PS=None -> Xbox=None
+12:07:28.656;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:28.794;Gomb;PS=None -> Xbox=None
+12:07:28.857;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:28.962;Gomb;PS=None -> Xbox=None
+12:07:29.022;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:29.125;Gomb;PS=None -> Xbox=None
+12:07:29.181;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:29.361;Gomb;PS=None -> Xbox=None
+12:07:29.661;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:29.818;Gomb;PS=None -> Xbox=None
+12:07:30.375;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:30.513;Gomb;PS=None -> Xbox=None
+12:07:30.993;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:31.119;Gomb;PS=None -> Xbox=None
+12:07:31.494;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:31.638;Gomb;PS=None -> Xbox=None
+12:07:32.177;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:32.321;Gomb;PS=None -> Xbox=None
+12:07:32.974;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:33.057;Gomb;PS=None -> Xbox=None
+12:07:33.243;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:33.359;Gomb;PS=None -> Xbox=None
+12:07:33.763;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:33.859;Gomb;PS=None -> Xbox=None
+12:07:33.956;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:34.064;Gomb;PS=None -> Xbox=None
+12:07:35.578;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:35.672;Gomb;PS=None -> Xbox=None
+12:07:35.836;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:35.945;Gomb;PS=None -> Xbox=None
+12:07:36.540;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:36.594;Gomb;PS=None -> Xbox=None
+12:07:36.715;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:07:36.803;Gomb;PS=None -> Xbox=None
+12:07:37.462;Gomb;PS=Cross -> Xbox=A
+12:07:37.602;Gomb;PS=None -> Xbox=None
+12:07:38.412;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:38.495;Gomb;PS=None -> Xbox=None
+12:07:38.537;Gomb;PS=Cross -> Xbox=A
+12:07:38.642;Gomb;PS=None -> Xbox=None
+12:07:39.689;Gomb;PS=Cross -> Xbox=A
+12:07:39.800;Gomb;PS=None -> Xbox=None
+12:07:40.080;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:40.177;Gomb;PS=None -> Xbox=None
+12:07:40.190;Gomb;PS=Cross -> Xbox=A
+12:07:40.285;Gomb;PS=None -> Xbox=None
+12:07:40.540;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:40.632;Gomb;PS=None -> Xbox=None
+12:07:40.690;Gomb;PS=Cross -> Xbox=A
+12:07:40.747;Gomb;PS=None -> Xbox=None
+12:07:41.113;Gomb;PS=Cross -> Xbox=A
+12:07:41.177;Gomb;PS=None -> Xbox=None
+12:07:43.938;Gomb;PS=Options -> Xbox=Start
+12:07:44.075;Gomb;PS=None -> Xbox=None
+12:07:46.075;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:46.171;Gomb;PS=None -> Xbox=None
+12:07:46.264;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:46.340;Gomb;PS=None -> Xbox=None
+12:07:46.433;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:46.508;Gomb;PS=None -> Xbox=None
+12:07:46.596;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:46.684;Gomb;PS=None -> Xbox=None
+12:07:46.761;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:46.853;Gomb;PS=None -> Xbox=None
+12:07:46.928;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:47.028;Gomb;PS=None -> Xbox=None
+12:07:47.961;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:48.095;Gomb;PS=None -> Xbox=None
+12:07:50.080;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:50.198;Gomb;PS=None -> Xbox=None
+12:07:50.440;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:50.547;Gomb;PS=None -> Xbox=None
+12:07:50.711;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:50.805;Gomb;PS=None -> Xbox=None
+12:07:51.271;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:51.355;Gomb;PS=None -> Xbox=None
+12:07:52.481;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:52.565;Gomb;PS=None -> Xbox=None
+12:07:52.889;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:52.990;Gomb;PS=None -> Xbox=None
+12:07:53.382;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:53.496;Gomb;PS=None -> Xbox=None
+12:07:53.665;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:53.780;Gomb;PS=None -> Xbox=None
+12:07:54.430;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:54.467;Gomb;PS=None -> Xbox=None
+12:07:54.717;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:54.777;Gomb;PS=None -> Xbox=None
+12:07:55.089;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:07:55.172;Gomb;PS=None -> Xbox=None
+12:07:55.741;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:07:55.927;Gomb;PS=None -> Xbox=None
+12:07:57.706;Gomb;PS=Square -> Xbox=X
+12:07:57.822;Gomb;PS=None -> Xbox=None
+12:07:58.112;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:07:58.214;Gomb;PS=None -> Xbox=None
+12:07:58.236;Gomb;PS=Cross -> Xbox=A
+12:07:58.320;Gomb;PS=None -> Xbox=None
+12:08:03.223;Gomb;PS=Square -> Xbox=X
+12:08:04.151;Gomb;PS=R2Digital -> Xbox=None
+12:08:38.753;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:08:38.818;Gomb;PS=None -> Xbox=None
+12:08:38.920;Gomb;PS=Cross -> Xbox=A
+12:08:39.047;Gomb;PS=None -> Xbox=None
+12:08:56.079;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:08:58.435;Gomb;PS=R2Digital -> Xbox=None
+12:08:59.605;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:08:59.939;Gomb;PS=R2Digital -> Xbox=None
+12:09:04.166;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:09:04.257;Gomb;PS=R2Digital -> Xbox=None
+12:09:04.354;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:09:04.474;Gomb;PS=R2Digital -> Xbox=None
+12:09:09.295;Gomb;PS=R2Digital, Options -> Xbox=Start
+12:09:09.439;Gomb;PS=R2Digital -> Xbox=None
+12:09:10.977;Gomb;PS=DPadRight -> Xbox=DPadRight
+12:09:11.101;Gomb;PS=None -> Xbox=None
+12:09:11.182;Gomb;PS=Cross -> Xbox=A
+12:09:11.323;Gomb;PS=None -> Xbox=None
+12:09:11.546;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:09:11.651;Gomb;PS=None -> Xbox=None
+12:09:11.671;Gomb;PS=Cross -> Xbox=A
+12:09:11.778;Gomb;PS=None -> Xbox=None
+12:09:23.546;Gomb;PS=Options -> Xbox=Start
+12:09:23.672;Gomb;PS=None -> Xbox=None
+12:09:24.619;Gomb;PS=Options -> Xbox=Start
+12:09:24.765;Gomb;PS=R2Digital -> Xbox=None
+12:09:55.641;Gomb;PS=Circle -> Xbox=B
+12:09:55.808;Gomb;PS=R2Digital -> Xbox=None
+12:09:58.114;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:10:00.600;Gomb;PS=R2Digital -> Xbox=None
+12:10:14.001;Gomb;PS=Square, L2Digital -> Xbox=X
+12:10:14.156;Gomb;PS=None -> Xbox=None
+12:10:15.018;Gomb;PS=Square -> Xbox=X
+12:10:15.234;Gomb;PS=None -> Xbox=None
+12:10:17.515;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:18.251;Gomb;PS=R2Digital -> Xbox=None
+12:10:26.653;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:27.571;Gomb;PS=R2Digital -> Xbox=None
+12:10:30.543;Gomb;PS=Square -> Xbox=X
+12:10:30.876;Gomb;PS=R2Digital -> Xbox=None
+12:10:31.181;Gomb;PS=Square, R2Digital -> Xbox=X
+12:10:31.357;Gomb;PS=R2Digital -> Xbox=None
+12:10:49.976;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:50.135;Gomb;PS=R2Digital -> Xbox=None
+12:10:51.169;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:51.881;Gomb;PS=R2Digital -> Xbox=None
+12:10:52.549;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:53.059;Gomb;PS=R2Digital -> Xbox=None
+12:10:54.162;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:10:54.489;Gomb;PS=R2Digital -> Xbox=None
+12:11:36.080;Gomb;PS=Square, L2Digital -> Xbox=X
+12:11:36.710;Gomb;PS=L2Digital, R2Digital -> Xbox=None
+12:11:37.602;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:11:38.991;Gomb;PS=R2Digital -> Xbox=None
+12:11:39.206;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:11:42.066;Gomb;PS=R2Digital -> Xbox=None
+12:11:50.764;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:11:51.737;Gomb;PS=R2Digital -> Xbox=None
+12:12:07.426;Gomb;PS=Cross, R2Digital -> Xbox=A
+12:12:08.248;Gomb;PS=R2Digital -> Xbox=None
+12:12:10.196;Gomb;PS=R1, R2Digital -> Xbox=RB
+12:12:11.114;Gomb;PS=R2Digital -> Xbox=None
+12:12:17.657;Gomb;PS=Cross -> Xbox=A
+12:12:17.790;Gomb;PS=None -> Xbox=None
+12:12:18.496;Gomb;PS=Cross -> Xbox=A
+12:12:18.642;Gomb;PS=None -> Xbox=None
+12:12:19.237;Gomb;PS=Cross -> Xbox=A
+12:12:19.347;Gomb;PS=None -> Xbox=None
+12:12:19.631;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:12:19.734;Gomb;PS=None -> Xbox=None
+12:12:19.812;Gomb;PS=Cross -> Xbox=A
+12:12:19.898;Gomb;PS=None -> Xbox=None
+12:12:20.133;Gomb;PS=DPadLeft -> Xbox=DPadLeft
+12:12:20.241;Gomb;PS=None -> Xbox=None
+12:12:20.308;Gomb;PS=Cross -> Xbox=A
+12:12:20.446;Gomb;PS=None -> Xbox=None
+12:12:20.773;Gomb;PS=Cross -> Xbox=A
+12:12:20.893;Gomb;PS=None -> Xbox=None
+12:12:24.515;Gomb;PS=Cross -> Xbox=A
+12:12:24.638;Gomb;PS=None -> Xbox=None
+12:12:26.230;Gomb;PS=Options -> Xbox=Start
+12:12:26.375;Gomb;PS=None -> Xbox=None
+12:12:27.325;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:12:27.989;Gomb;PS=None -> Xbox=None
+12:12:28.182;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:12:28.277;Gomb;PS=None -> Xbox=None
+12:12:28.359;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:12:28.464;Gomb;PS=None -> Xbox=None
+12:12:29.204;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:12:29.288;Gomb;PS=None -> Xbox=None
+12:12:31.512;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:12:31.599;Gomb;PS=None -> Xbox=None
+12:12:31.680;Gomb;PS=DPadDown -> Xbox=DPadDown
+12:12:31.781;Gomb;PS=None -> Xbox=None
+12:12:32.818;Gomb;PS=DPadUp -> Xbox=DPadUp
+12:12:32.924;Gomb;PS=None -> Xbox=None
+12:12:37.110;Gomb;PS=Circle -> Xbox=B
+12:12:37.214;Gomb;PS=None -> Xbox=None
+12:12:48.161;Meres;Naplozas leallitva

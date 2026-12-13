@@ -1,0 +1,296 @@
+<Window x:Class="PS5controllermapperdemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Controller Mapper Demo"
+        Height="900" Width="1320" MinHeight="780" MinWidth="1180"
+        WindowStartupLocation="CenterScreen"
+        Background="#1E1E1E"
+        Closing="Window_Closing">
+
+    <!-- # [AI2] MI-vel készült – Anthropic Claude (Claude Opus 5.5), 2026. 10. 19.
+         A felület (három oszlopos nyers / leképezés / XUSB nézet, statisztikák, napló, mérési kapcsolók)
+         MI segítségével készült a régi prototípus felületének átírásával. -->
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="CardBrush" Color="#2D2D30"/>
+        <SolidColorBrush x:Key="HeaderBrush" Color="#8AC7F5"/>
+        <SolidColorBrush x:Key="MutedBrush" Color="#B8B8B8"/>
+        <FontFamily x:Key="Mono">Consolas</FontFamily>
+
+        <Style x:Key="Card" TargetType="Border">
+            <Setter Property="Background" Value="{StaticResource CardBrush}"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="14"/>
+            <Setter Property="Margin" Value="6"/>
+        </Style>
+        <Style x:Key="CardHeader" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="{StaticResource HeaderBrush}"/>
+            <Setter Property="Margin" Value="0,0,0,8"/>
+        </Style>
+        <Style x:Key="Muted" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource MutedBrush}"/>
+            <Setter Property="FontSize" Value="11.5"/>
+            <Setter Property="TextWrapping" Value="Wrap"/>
+        </Style>
+        <Style x:Key="SubHeader" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#DDDDDD"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Margin" Value="0,12,0,6"/>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Margin" Value="0,0,20,0"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+        <Style x:Key="Bar" TargetType="ProgressBar">
+            <Setter Property="Height" Value="10"/>
+            <Setter Property="Maximum" Value="255"/>
+            <Setter Property="Foreground" Value="#16A34A"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ProgressBar">
+                        <Grid>
+                            <Border x:Name="PART_Track" Background="#E6E6E6" CornerRadius="2"/>
+                            <Border x:Name="PART_Indicator" Background="{TemplateBinding Foreground}"
+                                    HorizontalAlignment="Left" CornerRadius="2"/>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="StickRing" TargetType="Ellipse">
+            <Setter Property="Width" Value="90"/>
+            <Setter Property="Height" Value="90"/>
+            <Setter Property="Stroke" Value="#9A9A9A"/>
+            <Setter Property="StrokeThickness" Value="1"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="170"/>
+        </Grid.RowDefinitions>
+
+        <!-- Cím -->
+        <StackPanel Grid.Row="0" Margin="6,0,6,6">
+            <TextBlock Text="Controller Mapper Demo" FontSize="26" FontWeight="Bold" Foreground="White"/>
+            <TextBlock Text="DualSense (PS5)  -&gt;  mapping  -&gt;  virtual Xbox 360 controller" Foreground="{StaticResource MutedBrush}"/>
+        </StackPanel>
+
+        <!-- Állapotjelzők és kapcsolók -->
+        <Border Grid.Row="1" Style="{StaticResource Card}" Padding="12,10">
+            <WrapPanel VerticalAlignment="Center">
+                <StackPanel Orientation="Horizontal" Margin="0,4,20,4">
+                    <Ellipse x:Name="ControllerDot" Width="11" Height="11" Fill="#DC2626" Margin="0,0,8,0"/>
+                    <TextBlock x:Name="ControllerStatusText" Text="Controller: not connected" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,4,20,4">
+                    <Ellipse x:Name="PadDot" Width="11" Height="11" Fill="#6B7280" Margin="0,0,8,0"/>
+                    <TextBlock x:Name="PadStatusText" Text="Virtual pad: off" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,4,24,4">
+                    <Ellipse x:Name="HideDot" Width="11" Height="11" Fill="#6B7280" Margin="0,0,8,0"/>
+                    <TextBlock x:Name="HideStatusText" Text="HidHide: off" Foreground="White"/>
+                </StackPanel>
+
+                <CheckBox x:Name="SendToPadCheck" Content="Send to virtual Xbox 360 pad (ViGEm)"
+                          Checked="SendToPadCheck_Changed" Unchecked="SendToPadCheck_Changed" Margin="0,4,20,4"/>
+                <CheckBox x:Name="HideCheck" Content="Hide original DualSense (HidHide)"
+                          Checked="HideCheck_Changed" Unchecked="HideCheck_Changed" Margin="0,4,20,4"/>
+                <CheckBox x:Name="MeasureCheck" Content="Mérés rögzítése (CSV)"
+                          Checked="MeasureCheck_Changed" Unchecked="MeasureCheck_Changed" Margin="0,4,20,4"/>
+                <CheckBox x:Name="AxisCheck" Content="Tengelyminta rögzítése (kalibráció)"
+                          Checked="AxisCheck_Changed" Unchecked="AxisCheck_Changed" Margin="0,4,20,4"/>
+                <Button x:Name="ListDevicesButton" Content="List HID devices" Padding="10,3"
+                        Click="ListDevicesButton_Click" Margin="0,4,0,4"/>
+            </WrapPanel>
+        </Border>
+
+        <!-- Három oszlop: nyers riport / leképezés / XUSB -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.15*"/>
+                <ColumnDefinition Width="0.7*"/>
+                <ColumnDefinition Width="1.15*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 1. DualSense -->
+            <Border Grid.Column="0" Style="{StaticResource Card}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource CardHeader}" Text="1. DualSense - raw HID input report"/>
+                        <TextBlock Style="{StaticResource Muted}"
+                                   Text="First bytes of the report as they arrive from the controller. Bytes that changed since the last frame are highlighted."/>
+                        <StackPanel x:Name="RawLabelsPanel" Orientation="Horizontal" Margin="0,6,0,0"/>
+                        <StackPanel x:Name="RawBytesPanel" Orientation="Horizontal"/>
+
+                        <TextBlock Style="{StaticResource SubHeader}" Text="Parsed values"/>
+                        <StackPanel Orientation="Horizontal">
+                            <StackPanel Margin="0,0,18,0">
+                                <Canvas Width="90" Height="90">
+                                    <Ellipse Style="{StaticResource StickRing}"/>
+                                    <Ellipse x:Name="PsLeftDot" Width="12" Height="12" Fill="#3B82F6" Canvas.Left="39" Canvas.Top="39"/>
+                                </Canvas>
+                                <TextBlock Text="Left stick" Style="{StaticResource Muted}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                            </StackPanel>
+                            <StackPanel>
+                                <Canvas Width="90" Height="90">
+                                    <Ellipse Style="{StaticResource StickRing}"/>
+                                    <Ellipse x:Name="PsRightDot" Width="12" Height="12" Fill="#3B82F6" Canvas.Left="39" Canvas.Top="39"/>
+                                </Canvas>
+                                <TextBlock Text="Right stick" Style="{StaticResource Muted}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </StackPanel>
+
+                        <Grid Margin="0,12,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="30"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="40"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="22"/>
+                                <RowDefinition Height="22"/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="L2" Foreground="White" VerticalAlignment="Center"/>
+                            <ProgressBar x:Name="PsL2Bar" Grid.Column="1" Style="{StaticResource Bar}"/>
+                            <TextBlock x:Name="PsL2Text" Grid.Column="2" Text="0" Foreground="White" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="1" Text="R2" Foreground="White" VerticalAlignment="Center"/>
+                            <ProgressBar x:Name="PsR2Bar" Grid.Row="1" Grid.Column="1" Style="{StaticResource Bar}"/>
+                            <TextBlock x:Name="PsR2Text" Grid.Row="1" Grid.Column="2" Text="0" Foreground="White" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                        </Grid>
+
+                        <WrapPanel x:Name="PsButtonsPanel" Margin="0,12,0,0"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+
+            <!-- 2. Mapping -->
+            <Border Grid.Column="1" Style="{StaticResource Card}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource CardHeader}" Text="2. Mapping"/>
+                        <TextBlock Text="Profile" Foreground="White" Margin="0,0,0,4"/>
+                        <ComboBox x:Name="ProfileCombo" SelectedIndex="0" SelectionChanged="ProfileCombo_SelectionChanged">
+                            <ComboBoxItem Content="Default"/>
+                            <ComboBoxItem Content="Swapped"/>
+                            <ComboBoxItem Content="Custom"/>
+                        </ComboBox>
+
+                        <Grid Margin="0,14,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="30"/>
+                                <ColumnDefinition Width="80"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="32"/>
+                                <RowDefinition Height="32"/>
+                                <RowDefinition Height="32"/>
+                                <RowDefinition Height="32"/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Grid.Row="0" Text="Cross" Foreground="White" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="1" Text="Circle" Foreground="White" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="2" Text="Square" Foreground="White" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="3" Text="Triangle" Foreground="White" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="0" Grid.Column="1" Text="-&gt;" Style="{StaticResource Muted}" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="1" Grid.Column="1" Text="-&gt;" Style="{StaticResource Muted}" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="2" Grid.Column="1" Text="-&gt;" Style="{StaticResource Muted}" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="3" Grid.Column="1" Text="-&gt;" Style="{StaticResource Muted}" VerticalAlignment="Center"/>
+                            <ComboBox x:Name="CrossCombo" Grid.Row="0" Grid.Column="2" Margin="0,3" SelectionChanged="FaceCombo_SelectionChanged"/>
+                            <ComboBox x:Name="CircleCombo" Grid.Row="1" Grid.Column="2" Margin="0,3" SelectionChanged="FaceCombo_SelectionChanged"/>
+                            <ComboBox x:Name="SquareCombo" Grid.Row="2" Grid.Column="2" Margin="0,3" SelectionChanged="FaceCombo_SelectionChanged"/>
+                            <ComboBox x:Name="TriangleCombo" Grid.Row="3" Grid.Column="2" Margin="0,3" SelectionChanged="FaceCombo_SelectionChanged"/>
+                        </Grid>
+
+                        <TextBlock Style="{StaticResource SubHeader}" Text="Active table"/>
+                        <TextBlock x:Name="ActiveTableText" FontFamily="{StaticResource Mono}" Foreground="White"/>
+
+                        <TextBlock Style="{StaticResource SubHeader}" Text="Conversions"/>
+                        <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,6" Text="Sticks: 0..255 (centre 128) -&gt; -32768..32767 (centre 0), a = (v - 128) * 257"/>
+                        <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,6" Text="Stick Y: inverted (HID: up = 0, XInput: up = positive)"/>
+                        <TextBlock Style="{StaticResource Muted}" Margin="0,0,0,6" Text="Triggers: 0..255 -&gt; 0..255"/>
+                        <TextBlock Style="{StaticResource Muted}" Text="D-pad: 4-bit hat value (0..8) -&gt; 4 separate buttons"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+
+            <!-- 3. Xbox 360 -->
+            <Border Grid.Column="2" Style="{StaticResource Card}">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource CardHeader}" Text="3. Xbox 360 - XInput / XUSB report"/>
+                        <TextBlock Style="{StaticResource Muted}"
+                                   Text="The 20-byte report a real Xbox 360 pad would send. This is what the virtual pad submits to Windows."/>
+                        <TextBlock x:Name="XusbText" FontFamily="{StaticResource Mono}" Foreground="White" Margin="0,6,0,0"/>
+                        <TextBlock x:Name="XusbDecodedText" FontFamily="{StaticResource Mono}" Foreground="White" Margin="0,10,0,0"/>
+
+                        <TextBlock Style="{StaticResource SubHeader}" Text="Decoded values"/>
+                        <StackPanel Orientation="Horizontal">
+                            <StackPanel Margin="0,0,18,0">
+                                <Canvas Width="90" Height="90">
+                                    <Ellipse Style="{StaticResource StickRing}"/>
+                                    <Ellipse x:Name="XLeftDot" Width="12" Height="12" Fill="#22C55E" Canvas.Left="39" Canvas.Top="39"/>
+                                </Canvas>
+                                <TextBlock Text="Left stick" Style="{StaticResource Muted}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                            </StackPanel>
+                            <StackPanel>
+                                <Canvas Width="90" Height="90">
+                                    <Ellipse Style="{StaticResource StickRing}"/>
+                                    <Ellipse x:Name="XRightDot" Width="12" Height="12" Fill="#22C55E" Canvas.Left="39" Canvas.Top="39"/>
+                                </Canvas>
+                                <TextBlock Text="Right stick" Style="{StaticResource Muted}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </StackPanel>
+
+                        <Grid Margin="0,12,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="30"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="40"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="22"/>
+                                <RowDefinition Height="22"/>
+                            </Grid.RowDefinitions>
+                            <TextBlock Text="LT" Foreground="White" VerticalAlignment="Center"/>
+                            <ProgressBar x:Name="XLtBar" Grid.Column="1" Style="{StaticResource Bar}"/>
+                            <TextBlock x:Name="XLtText" Grid.Column="2" Text="0" Foreground="White" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                            <TextBlock Grid.Row="1" Text="RT" Foreground="White" VerticalAlignment="Center"/>
+                            <ProgressBar x:Name="XRtBar" Grid.Row="1" Grid.Column="1" Style="{StaticResource Bar}"/>
+                            <TextBlock x:Name="XRtText" Grid.Row="1" Grid.Column="2" Text="0" Foreground="White" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                        </Grid>
+
+                        <WrapPanel x:Name="XButtonsPanel" Margin="0,12,0,0"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </Grid>
+
+        <!-- Statisztikák és napló -->
+        <Border Grid.Row="3" Style="{StaticResource Card}">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="360"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock Style="{StaticResource CardHeader}" Text="Live statistics"/>
+                    <TextBlock x:Name="StatsText" FontFamily="{StaticResource Mono}" Foreground="White"
+                               Text="Input reports/s   : -"/>
+                </StackPanel>
+                <DockPanel Grid.Column="1">
+                    <TextBlock DockPanel.Dock="Top" Style="{StaticResource CardHeader}" Text="Log"/>
+                    <ListBox x:Name="LogList" Background="#1A1A1A" Foreground="#E5E5E5" BorderThickness="0"
+                             FontFamily="{StaticResource Mono}" FontSize="12"/>
+                </DockPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
