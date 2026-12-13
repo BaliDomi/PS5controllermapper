@@ -41,7 +41,7 @@ NuGet-csomagok (a Visual Studio fordításkor automatikusan letölti):
 ## Fordítás és futtatás
 
 1. Nyisd meg a `PS5controllermapperdemo.slnx` fájlt Visual Studióban.
-2. Build → Build Solution (a NuGet-csomagok visszaállítása automatikus).
+2. Build - Build Solution (a NuGet-csomagok visszaállítása automatikus).
 3. Futtatás (F5). A HidHide-elrejtéshez a Visual Studiót vagy az exe-t rendszergazdaként kell indítani.
 
 Parancssorból: `dotnet build PS5controllermapperdemo/PS5controllermapperdemo.csproj -c Release`
